@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- esc_8 「느 집엔 이거 없지」 — 생강나무 노란 꽃(강원의 동백꽃) 문장 -->
+  <rect width="64" height="64" rx="14" fill="#3a2c1a"/>
+  <g transform="translate(32 33)">
+    <path d="M0 14 q-2 -10 -6 -16" stroke="#7a9a5a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <g fill="#e8c44a">
+      <circle cx="-9" cy="-6" r="6.2"/>
+      <circle cx="-1" cy="-13" r="5.4"/>
+      <circle cx="7" cy="-5" r="6.6"/>
+      <circle cx="1" cy="2" r="5"/>
+      <circle cx="-12" cy="3" r="4.2"/>
+    </g>
+    <g fill="#c99a2e">
+      <circle cx="-9" cy="-6" r="1.7"/>
+      <circle cx="-1" cy="-13" r="1.5"/>
+      <circle cx="7" cy="-5" r="1.8"/>
+      <circle cx="1" cy="2" r="1.4"/>
+      <circle cx="-12" cy="3" r="1.2"/>
+    </g>
+  </g>
+</svg>

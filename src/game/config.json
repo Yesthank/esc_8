@@ -1,0 +1,649 @@
+{
+  "id": "dongbaek",
+  "title": "느 집엔 이거 없지",
+  "description": "김유정 「동백꽃」(1936) 오마주 — 아침에 보니 홰가 통째로 비었다. 고놈의 계집애 짓이다. 닭장 빗장부터 장독대 쪽지까지, 그 애가 깔아 둔 장난 길을 풀며 노란 동백꽃 산기슭까지. 마지막 두 글자는, 평생 욕인 줄 알았던 그 말이다.",
+  "thumbnail": "/rooms/dongbaek-thumb.png",
+  "timeLimit": 2400,
+  "startRoom": "room-madang",
+  "rooms": [
+    {
+      "id": "room-madang",
+      "name": "우리집 마당",
+      "background": "/rooms/bg-madang.png",
+      "hotspots": [
+        {
+          "id": "room-madang-h1",
+          "area": [
+            5,
+            34,
+            17,
+            30
+          ],
+          "label": "홰의 닭들",
+          "action": {
+            "type": "examine",
+            "text": "홰에 자리가 다섯 — 맨 왼쪽 홰 머리가 비었다. 장닭이 앉던 자리다. 점박이, 검둥이, 노랑이, 흰둥이 넷만 남아 제자리를 지킨다."
+          }
+        },
+        {
+          "id": "room-madang-h2",
+          "area": [
+            24,
+            6,
+            11,
+            15
+          ],
+          "label": "알 적바림",
+          "action": {
+            "type": "examine",
+            "text": "닭장 기둥의 알 적바림 — 어미 닭별로 며칠 새 받은 알 수가 적혀 있다. 흰둥이 셋, 점박이 여덟, 노랑이 여섯, 검둥이 하나."
+          }
+        },
+        {
+          "id": "room-madang-h3",
+          "area": [
+            37,
+            6,
+            11,
+            13
+          ],
+          "label": "담 밑 아이의 말",
+          "action": {
+            "type": "examine",
+            "text": "이웃집 조무래기가 담 너머로 일러바친다 — \"점순이 누나가 노래를 부르면서 닭들을 차례로 짚었어. 짚인 놈은 두고, 끝까지 남은 놈을 안고 갔어!\" 담벼락에 조무래기들의 셈노래 낙서가 있다: 하나는 홰 · 둘은 모이 · 셋은 깃 · 넷에 샌다. 한 마디에 한 자리씩 — 끝에 닿으면 처음부터."
+          }
+        },
+        {
+          "id": "room-madang-h4",
+          "area": [
+            21,
+            56,
+            10,
+            32
+          ],
+          "label": "닭장 빗장",
+          "action": {
+            "type": "puzzle",
+            "puzzleId": "db-semsong"
+          }
+        },
+        {
+          "id": "room-madang-h5",
+          "area": [
+            70,
+            8,
+            10,
+            10
+          ],
+          "label": "감자 광주리",
+          "action": {
+            "type": "examine",
+            "text": "닭장 곁, 점순이 두고 간 광주리 — 더운 김은 식었어도 굵은 감자 세 알이 그대로다. 보자기 귀퉁이에 숯글씨로 작은 수들이 짝을 지어 적혀 있다. 뜻은 아직 몰라도, 수첩에 옮겨 적는다."
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-semsong-solved",
+            "value": true
+          }
+        },
+        {
+          "id": "room-madang-h6",
+          "area": [
+            56,
+            7,
+            12,
+            14
+          ],
+          "label": "장독대 쪽지",
+          "action": {
+            "type": "examine",
+            "text": "장독대에 비뚤거리는 언문 쪽지가 꽂혔다 — \"첫째, 제일 큰 독. 둘째, 뚜껑 연 독. 셋째, 금줄 두른 독. 넷째, 아가리 넓은 독. — 미운 점순이.\" 동네 사람들 말이 떠오른다. 고 계집애 말은 곧이 들을 게 못 된다더라."
+          }
+        },
+        {
+          "id": "room-madang-h7",
+          "area": [
+            38,
+            26,
+            18,
+            20
+          ],
+          "label": "장독 여섯",
+          "action": {
+            "type": "examine",
+            "text": "크고 작은 독 여섯 — 어깨마다 분필로 됫수가 적혔다. 뚜껑이 닫힌 독은 하나뿐이고, 금줄을 안 두른 독도 하나, 아가리가 좁은 목단지도 하나다."
+          }
+        },
+        {
+          "id": "room-madang-h8",
+          "area": [
+            81.5,
+            56,
+            9,
+            32
+          ],
+          "label": "광 자물쇠",
+          "action": {
+            "type": "puzzle",
+            "puzzleId": "db-jjokji"
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-semsong-solved",
+            "value": true
+          }
+        },
+        {
+          "id": "room-madang-h9",
+          "area": [
+            42,
+            44,
+            11,
+            30
+          ],
+          "label": "사립문",
+          "action": {
+            "type": "move",
+            "roomId": "room-jeomsun"
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-jjokji-solved",
+            "value": true
+          }
+        }
+      ],
+      "nav": {},
+      "entryDialog": "dlg-room-madang",
+      "entryEffect": "flicker"
+    },
+    {
+      "id": "room-jeomsun",
+      "name": "점순네 울안",
+      "background": "/rooms/bg-jeomsun.png",
+      "hotspots": [
+        {
+          "id": "room-jeomsun-h1",
+          "area": [
+            6,
+            18,
+            13,
+            34
+          ],
+          "label": "외상 치부",
+          "action": {
+            "type": "examine",
+            "text": "마루 기둥의 치부 — 우리 집이 꾸어다 먹은 기록이다. 초나흘 좁쌀 두 되, 열엿새 보리 한 말, 스무날 감자 한 광주리, 초여드레 조 닷 되. 날짜 곁에 작은 숫자가 병기되어 있다: 4 · 16 · 20 · 8."
+          }
+        },
+        {
+          "id": "room-jeomsun-h2",
+          "area": [
+            24,
+            6,
+            11,
+            15
+          ],
+          "label": "기둥의 달력",
+          "action": {
+            "type": "examine",
+            "text": "한 달 달력 낱장 — 2, 7, 12, 17, 22, 27에 동그라미가 쳐 있고 곁에 \"장\"이라 적혔다. 닷새마다 장이 선다. 외상은 장날에 갚는 법이다."
+          }
+        },
+        {
+          "id": "room-jeomsun-h3",
+          "area": [
+            21,
+            56,
+            10,
+            32
+          ],
+          "label": "뒤주 자물쇠",
+          "action": {
+            "type": "puzzle",
+            "puzzleId": "db-credit"
+          }
+        },
+        {
+          "id": "room-jeomsun-h4",
+          "area": [
+            43,
+            20,
+            14,
+            26
+          ],
+          "label": "점순네 살강",
+          "action": {
+            "type": "examine",
+            "text": "점순네 살강 — 사기병, 무쇠솥, 뚝배기, 옹배기, 채반, 함지, 됫박, 바가지가 반질반질 늘어섰다. 세간마다 장 본 값을 적은 종이가 붙었다."
+          }
+        },
+        {
+          "id": "room-jeomsun-h5",
+          "area": [
+            72.5,
+            17,
+            11,
+            26
+          ],
+          "label": "담 너머 우리 살강",
+          "action": {
+            "type": "examine",
+            "text": "낮은 담 너머로 우리 집 살강이 마주 보인다 — 무쇠솥, 옹배기, 남박, 함지, 표주박, 바가지. 그게 전부다. 느 집엔 이거 없지, 하던 목소리가 시렁 위에 얹혀 있다."
+          }
+        },
+        {
+          "id": "room-jeomsun-h6",
+          "area": [
+            37,
+            6,
+            11,
+            13
+          ],
+          "label": "봉당의 씨암탉",
+          "action": {
+            "type": "examine",
+            "text": "봉당에 우리 씨암탉이 묶여 있다 — 볼기짝을 쥐어박혔는지 풀이 죽었다. 끌러 안아 든다. 알집은 무사한 듯하다."
+          }
+        },
+        {
+          "id": "room-jeomsun-h7",
+          "area": [
+            73,
+            42,
+            18,
+            24
+          ],
+          "label": "장독대 궤",
+          "action": {
+            "type": "puzzle",
+            "puzzleId": "db-salgang"
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-credit-solved",
+            "value": true
+          }
+        },
+        {
+          "id": "room-jeomsun-h8",
+          "area": [
+            55,
+            30,
+            10,
+            38
+          ],
+          "label": "뒤란 사잇문",
+          "action": {
+            "type": "move",
+            "roomId": "room-trail"
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-salgang-solved",
+            "value": true
+          }
+        }
+      ],
+      "nav": {
+        "left": "room-madang"
+      },
+      "entryDialog": "dlg-room-jeomsun"
+    },
+    {
+      "id": "room-trail",
+      "name": "산길 어귀",
+      "background": "/rooms/bg-trail.png",
+      "hotspots": [
+        {
+          "id": "room-trail-h1",
+          "area": [
+            10,
+            46,
+            22,
+            36
+          ],
+          "label": "그루터기 단면",
+          "action": {
+            "type": "examine",
+            "text": "큰 그루터기 단면 — 나이테가 동심원으로 또렷하다. 도끼 자국에 2, 옹이에 7, 껍질 곁 새김에 1, 송진 흉터에 4 — 눈에 띄는 차례는 어지럽다. 나무꾼이 제 연장궤 다이얼을 새겨 둔 모양인데, 새김마다 박힌 깊이가 다르다."
+          }
+        },
+        {
+          "id": "room-trail-h2",
+          "area": [
+            59,
+            52,
+            17,
+            24
+          ],
+          "label": "연장궤",
+          "action": {
+            "type": "puzzle",
+            "puzzleId": "db-stump"
+          }
+        },
+        {
+          "id": "room-trail-h3",
+          "area": [
+            26,
+            10,
+            13,
+            24
+          ],
+          "label": "버드나무 밑",
+          "action": {
+            "type": "examine",
+            "text": "버드나무 밑에 대팻밥과 비튼 껍질이 흩어졌다 — 누가 호드기를 깎아 분 자리다. 바람결에 그 소리가 끊길 듯 이어진다. 산기슭 쪽이다."
+          }
+        },
+        {
+          "id": "room-trail-h4",
+          "area": [
+            70,
+            22,
+            13,
+            30
+          ],
+          "label": "지게와 삭정이",
+          "action": {
+            "type": "examine",
+            "text": "소나무 삭정이를 따며 가만히 생각해 본다 — 나흘 전 감자, 어제의 닭, 오늘의 빈 홰. 고년의 속을 당최 모르겠다."
+          }
+        },
+        {
+          "id": "room-trail-h5",
+          "area": [
+            42,
+            20,
+            12,
+            60
+          ],
+          "label": "고갯길",
+          "action": {
+            "type": "move",
+            "roomId": "room-hill"
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-stump-solved",
+            "value": true
+          }
+        }
+      ],
+      "nav": {
+        "left": "room-jeomsun"
+      },
+      "entryDialog": "dlg-room-trail",
+      "entryEffect": "blackout"
+    },
+    {
+      "id": "room-hill",
+      "name": "동백꽃 산기슭",
+      "background": "/rooms/bg-hill.png",
+      "hotspots": [
+        {
+          "id": "room-hill-h1",
+          "area": [
+            14,
+            42,
+            22,
+            30
+          ],
+          "label": "닭싸움",
+          "action": {
+            "type": "examine",
+            "text": "점순네 큰 수탉이 우리 수탉을 사정없이 닦아 세운다 — 면두에서 선혈이 뚝뚝 듣는다. 거의 빈사지경이다. 떼어 놓으려면 이 악을 어디다 풀어야 하나."
+          }
+        },
+        {
+          "id": "room-hill-h2",
+          "area": [
+            29,
+            6,
+            12,
+            14
+          ],
+          "label": "너럭바위의 호드기",
+          "action": {
+            "type": "examine",
+            "text": "너럭바위 위에 호드기가 놓였다 — 아직 물기가 마르지 않았다. 방금까지 불던 것이다. 그 애는 보이지 않는다."
+          }
+        },
+        {
+          "id": "room-hill-h3",
+          "area": [
+            56,
+            7,
+            12,
+            14
+          ],
+          "label": "노란 동백꽃",
+          "action": {
+            "type": "examine",
+            "text": "바윗돌 틈마다 노란 동백꽃이 소보록하니 깔렸다. 알싸한, 그리고 향긋한 냄새가 코끝을 스친다."
+          }
+        },
+        {
+          "id": "room-hill-h4",
+          "area": [
+            45,
+            58,
+            14,
+            24
+          ],
+          "label": "점순의 보퉁이",
+          "action": {
+            "type": "puzzle",
+            "puzzleId": "dongbaek-cipher"
+          },
+          "activeWhen": {
+            "type": "flag",
+            "flagId": "db-stump-solved",
+            "value": true
+          }
+        }
+      ],
+      "nav": {},
+      "entryDialog": "dlg-room-hill",
+      "entryEffect": "shake"
+    }
+  ],
+  "puzzles": [
+    {
+      "type": "keypad",
+      "id": "db-semsong",
+      "title": "닭장 빗장",
+      "answer": "6138",
+      "digits": 4,
+      "reward": {
+        "type": "flag",
+        "flagId": "db-semsong-solved",
+        "flagValue": true,
+        "text": "노래를 되짚자 셈이 맞아떨어진다 — 끝까지 남는 자리는 과연 빈 홰 머리다. 빗장이 풀린다.\n닭장 곁, 점순이 두고 간 감자 광주리가 보인다. 수탉과 맞바꾸듯 놓고 간 것이다."
+      },
+      "solvedFlag": "db-semsong-solved"
+    },
+    {
+      "type": "keypad",
+      "id": "db-jjokji",
+      "title": "광 자물쇠",
+      "answer": "3918",
+      "digits": 4,
+      "reward": {
+        "type": "flag",
+        "flagId": "db-jjokji-solved",
+        "flagValue": true,
+        "text": "쪽지를 거꾸로 읽자 독 넷이 차례를 찾는다. 광 자물쇠가 툭 떨어진다 — 안에서 사립문 고리 열쇠. 고놈의 계집애, 글씨까지 거꾸로다."
+      },
+      "solvedFlag": "db-jjokji-solved"
+    },
+    {
+      "type": "keypad",
+      "id": "db-credit",
+      "title": "뒤주 자물쇠",
+      "answer": "3124",
+      "digits": 4,
+      "reward": {
+        "type": "flag",
+        "flagId": "db-credit-solved",
+        "flagValue": true,
+        "text": "장날 셈이 맞아떨어지자 뒤주가 열린다 — 보리 가마 위에 한 입 베어 문 봄감자 한 알. 누가 먹다 갔는지는 물을 것도 없다."
+      },
+      "solvedFlag": "db-credit-solved"
+    },
+    {
+      "type": "keypad",
+      "id": "db-salgang",
+      "title": "장독대 궤",
+      "answer": "4816",
+      "digits": 4,
+      "reward": {
+        "type": "flag",
+        "flagId": "db-salgang-solved",
+        "flagValue": true,
+        "text": "없는 것 넷을 짚어 내자 궤가 열린다 — 사잇문 고리 열쇠와, 노란 꽃잎 한 줌. 산기슭 쪽으로 난 뒤란 사잇문이 덜컹인다."
+      },
+      "solvedFlag": "db-salgang-solved"
+    },
+    {
+      "type": "keypad",
+      "id": "db-stump",
+      "title": "연장궤",
+      "answer": "7421",
+      "digits": 4,
+      "reward": {
+        "type": "flag",
+        "flagId": "db-stump-solved",
+        "flagValue": true,
+        "text": "속엣것부터 차례로 — 연장궤가 열리고 고갯길 빗장 열쇠가 나온다. 그 순간, 호드기 소리가 뚝 그쳤다. 푸드득, 푸드득 — 닭의 횃소리가 그 자리를 메운다."
+      },
+      "solvedFlag": "db-stump-solved"
+    },
+    {
+      "type": "text-input",
+      "id": "dongbaek-cipher",
+      "title": "암호 노트",
+      "prompt": "보퉁이를 풀자 — 장에서 물건 싸 온 잡지 낱장 몇 장이 곱게 접혀 있다. 손때가 묻도록 읽은 자국. 어쩐지 낯익은 이야기다.\n수첩에 옮겨 둔 광주리의 숯글씨 쌍수가 낱장의 어절을 가리킨다 — 앞 수는 어절의 번지, 뒤 수는 그 어절의 글자.\n두 글자다. 그 애가 평생 너에게 던지던, 그 말.",
+      "answer": "바보",
+      "placeholder": "2글자",
+      "isKorean": true,
+      "solvedFlag": "cipher-solved",
+      "reward": {
+        "type": "flag",
+        "flagId": "cipher-solved",
+        "flagValue": true,
+        "text": "마지막 자물쇠가 묻는 것은 닭도 감자도 아니었다 — 그 애의 입버릇 그 자체다. 좌표가 가리킨 두 글자, 바보. 평생 욕인 줄 알았던 말을 제 손으로 입력하는 순간, 그것이 거꾸로 적힌 부름이었음이 드러난다. 이름을 버린 자(esc_4)와 이름을 되찾은 자(esc_6), 부르지 못한 말(esc_7)을 지나 — 이번에는 거꾸로 온 말이 바로 읽힌다. 노란 동백꽃 속, 알싸한, 그리고 향긋한 그 냄새.",
+        "effect": "lightning"
+      }
+    }
+  ],
+  "items": [],
+  "dialogs": [
+    {
+      "id": "dlg-room-madang",
+      "lines": [
+        {
+          "text": "푸드득 — 홰 치는 소리에 눈을 떴다. 아침 마당, 닭장 문이 비뚜름히 열려 있다.\n홰 머리, 장닭이 앉던 맨 왼쪽 자리가 비었다. 암탉 넷만 남아 꼬꼬댁거린다.\n울타리 너머에서 본 사람이 있단다 — 고놈의 계집애가 노래를 부르며 닭들을 짚더라고.\n닭장 빗장엔 못 보던 자물쇠, 장독대엔 비뚤거리는 언문 쪽지. 온 집이 그 애의 장난 길이다.\n해 지기 전에 수탉을 찾아와야 한다 — 마름집 눈 밖에 나면, 땅도 집도 끝장이다."
+        }
+      ]
+    },
+    {
+      "id": "dlg-room-jeomsun",
+      "lines": [
+        {
+          "text": "한낮의 점순네 울안 — 봉당에 우리 씨암탉이 묶여 있다. 볼기짝을 쥐어박혔는지 풀이 죽었다.\n마루 기둥에 외상 치부가 걸렸다 — 양식이 딸릴 때마다 우리가 꾸어다 먹은 기록이다. 남의 장부에 적힌 우리 집 가난이, 남의 마당에서 더 크게 보인다.\n살강 위 세간들이 반질반질하다 — 담 너머로 우리 집 살강이 마주 보인다. 느 집엔 이거 없지, 하던 그 목소리가 살강 위에 얹혀 있다."
+        }
+      ]
+    },
+    {
+      "id": "dlg-room-trail",
+      "lines": [
+        {
+          "text": "오후 — 지게를 지고 산길 어귀에 들었다. 나무터엔 베어 낸 그루터기들이 둥글게 패 있다.\n바람결에 호드기 소리가 끊길 듯 이어진다. 산기슭 쪽이다.\n나무꾼의 연장궤가 길목을 막고 앉았다 — 다이얼 수는 그루터기 단면 어딘가에 새겨져 있다던가."
+        }
+      ]
+    },
+    {
+      "id": "dlg-room-hill",
+      "lines": [
+        {
+          "text": "산기슭 — 노란 동백꽃이 바윗돌 틈마다 소보록하다.\n그 한복판에서 닭 두 마리가 엉켜 돈다. 점순네 큰 수탉이 우리 수탉을 사정없이 닦아 세우고 있다 — 거의 빈사지경이다.\n너럭바위 위, 그 애가 앉았던 자리에 보퉁이 하나가 놓였다. 호드기 소리는 그쳤다. 그 애는 보이지 않는다."
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "forPuzzle": "db-semsong",
+      "steps": [
+        "노래 한 마디에 한 자리씩 — 빈 자리도 자리다. 끝에 닿으면 처음부터.",
+        "짚여 나간 차례대로 적바림의 수를. 바르게 셈하면 마지막 남는 자리가 빈 홰 머리다."
+      ]
+    },
+    {
+      "forPuzzle": "db-jjokji",
+      "steps": [
+        "점순이 말은 곧이 들으면 탈이다 — 서명부터 거꾸로다.",
+        "반대로 — 제일 작은 독부터. 짚인 독 어깨의 분필 수를 차례로."
+      ]
+    },
+    {
+      "forPuzzle": "db-credit",
+      "steps": [
+        "외상은 장날에 갚는 법이다 — 달력의 동그라미가 장날이다.",
+        "꾼 날에서 다음 장 서는 날까지 손가락을 꼽아라. 치부 줄 차례로."
+      ]
+    },
+    {
+      "forPuzzle": "db-salgang",
+      "steps": [
+        "느 집엔 이거 없지 — 그 말이 목록이다.",
+        "점순네엔 있는데 우리 살강에 없는 것 넷. 점순네 시렁 차례로 값을."
+      ]
+    },
+    {
+      "forPuzzle": "db-stump",
+      "steps": [
+        "나무는 속부터 자란다 — 속엣것이 옛날이다.",
+        "중심에서 가까운 새김부터, 바깥으로 차례차례."
+      ]
+    }
+  ],
+  "clearCondition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "flag",
+        "flagId": "db-semsong-solved",
+        "value": true
+      },
+      {
+        "type": "flag",
+        "flagId": "db-jjokji-solved",
+        "value": true
+      },
+      {
+        "type": "flag",
+        "flagId": "db-credit-solved",
+        "value": true
+      },
+      {
+        "type": "flag",
+        "flagId": "db-salgang-solved",
+        "value": true
+      },
+      {
+        "type": "flag",
+        "flagId": "db-stump-solved",
+        "value": true
+      },
+      {
+        "type": "flag",
+        "flagId": "cipher-solved",
+        "value": true
+      }
+    ]
+  },
+  "clearMessage": "마지막 자물쇠가 묻는 것은 닭도 감자도 아니었다 — 그 애의 입버릇 그 자체다. 좌표가 가리킨 두 글자, 바보. 평생 욕인 줄 알았던 말을 제 손으로 입력하는 순간, 그것이 거꾸로 적힌 부름이었음이 드러난다. 이름을 버린 자(esc_4)와 이름을 되찾은 자(esc_6), 부르지 못한 말(esc_7)을 지나 — 이번에는 거꾸로 온 말이 바로 읽힌다. 노란 동백꽃 속, 알싸한, 그리고 향긋한 그 냄새."
+}
